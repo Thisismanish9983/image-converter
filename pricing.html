@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans — DocuMorph Pro ($8/mo & $79/yr)</title>
+  <meta name="description" content="Simple transparent pricing for DocuMorph. Choose between Monthly ($8) and Annual ($79) plans with UPI and Card checkout.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo" aria-label="DocuMorph Home">
+        <div class="logo-icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M4 4C4 2.89543 4.89543 2 6 2H14L20 8V20C20 21.1046 19.1046 22 18 22H6C4.89543 22 4 21.1046 4 20V4Z" fill="url(#origamiGradP1)" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1.6"/>
+            <path d="M14 2V8H20" stroke="#06b6d4" stroke-width="1.6"/>
+            <path d="M8 12L12 8L16 12L12 16L8 12Z" fill="url(#origamiGradP2)"/>
+            <defs>
+              <linearGradient id="origamiGradP1" x1="4" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#06b6d4"/>
+                <stop offset="1" stop-color="#2563eb"/>
+              </linearGradient>
+              <linearGradient id="origamiGradP2" x1="8" y1="8" x2="16" y2="16" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#06b6d4"/>
+                <stop offset="1" stop-color="#4f46e5"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-name">Docu<span class="brand-gradient">Morph</span></div>
+      </a>
+
+      <nav class="header-nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="pricing.html" class="nav-link active">Pricing</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="quota-pill" id="headerQuotaPill">
+          <span class="quota-dot"></span>
+          <span id="headerQuotaText">Free Credits: 5 / 5</span>
+        </div>
+        <div id="headerAuthActions" style="display: flex; align-items: center; gap: 8px;">
+          <button type="button" class="btn-outline" id="headerLoginBtn">Log in</button>
+          <button type="button" class="btn-primary" id="headerRegisterBtn">Get Started</button>
+        </div>
+        <button type="button" class="mobile-nav-toggle" id="mobileNavToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-wrapper" style="padding: 56px 0 36px 0;">
+      <div class="container">
+        <div class="hero-pill-badge">
+          <span>💎</span>
+          <span>FLEXIBLE PLANS FOR EVERY WORKFLOW</span>
+        </div>
+        <h1 class="hero-headline">
+          Simple, Transparent <span class="highlight-word">Pricing.</span>
+        </h1>
+        <p class="hero-lead">
+          Start with 5 free conversions or upgrade to Pro for unlimited document processing. Instant checkout with UPI Scanner or Credit/Debit Card.
+        </p>
+      </div>
+    </section>
+
+    <!-- Pricing Grid Section -->
+    <section class="pricing-section" style="background: transparent; border: none; padding-top: 20px;">
+      <div class="container">
+        
+        <div class="pricing-cards-grid">
+          
+          <!-- Monthly Plan: $8/mo -->
+          <div class="pricing-card">
+            <h3 class="plan-title">Monthly Pro</h3>
+            <p class="plan-desc">For short-term projects and casual document tasks.</p>
+            
+            <div class="plan-price-wrap">
+              <span class="plan-currency">$</span>
+              <span class="plan-price">8</span>
+              <span class="plan-period">/ month</span>
+            </div>
+
+            <ul class="plan-features-list">
+              <li class="plan-feature-item checked">Unlimited conversions across all tools</li>
+              <li class="plan-feature-item checked">JPG, PNG, WEBP, BMP, SVG to PDF</li>
+              <li class="plan-feature-item checked">PDF to Microsoft Word (.docx)</li>
+              <li class="plan-feature-item checked">Word (.docx) to PDF</li>
+              <li class="plan-feature-item checked">Multi-file batch upload (up to 50 files)</li>
+              <li class="plan-feature-item checked">High resolution 300 DPI PDF output</li>
+              <li class="plan-feature-item checked">Priority email support</li>
+              <li class="plan-feature-item checked">Zero ads, zero watermarks</li>
+            </ul>
+
+            <button type="button" class="plan-cta-btn btn-outline btn-subscribe-monthly">
+              <span>Subscribe for $8/mo</span>
+              <span>→</span>
+            </button>
+          </div>
+
+          <!-- Yearly Plan: $79/yr (Save 18%) -->
+          <div class="pricing-card featured">
+            <span class="popular-badge">Best Value &bull; Save 18%</span>
+            <h3 class="plan-title">Annual Pro</h3>
+            <p class="plan-desc">For power users, businesses, and ongoing document operations.</p>
+            
+            <div class="plan-price-wrap">
+              <span class="plan-currency">$</span>
+              <span class="plan-price">79</span>
+              <span class="plan-period">/ year</span>
+            </div>
+
+            <ul class="plan-features-list">
+              <li class="plan-feature-item checked">Everything in Monthly Pro</li>
+              <li class="plan-feature-item checked">Unlimited conversions for 365 days</li>
+              <li class="plan-feature-item checked">Save $17 compared to monthly billing</li>
+              <li class="plan-feature-item checked">Maximum 200MB file size per conversion</li>
+              <li class="plan-feature-item checked">OCR text recognition engine</li>
+              <li class="plan-feature-item checked">VIP dedicated support channel</li>
+              <li class="plan-feature-item checked">Early access to new converter formats</li>
+            </ul>
+
+            <button type="button" class="plan-cta-btn btn-primary btn-subscribe-yearly">
+              <span>Get Annual Plan ($79/yr)</span>
+              <span>⭐</span>
+            </button>
+          </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 48px; color: var(--text-muted); font-size: 0.92rem;">
+          <p>
+            Supported payment methods: <strong>UPI Scanner (Google Pay, PhonePe, Paytm, BHIM)</strong> and <strong>Visa, MasterCard, American Express</strong>.
+          </p>
+          <p style="margin-top: 4px; font-size: 0.82rem; color: var(--text-light);">
+            Registered Merchant: <strong>Kusanam Siva Kumar</strong> &bull; 100% Secure Checkout Guarantee.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <div class="brand-logo">
+            <div class="logo-icon-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M4 4C4 2.89543 4.89543 2 6 2H14L20 8V20C20 21.1046 19.1046 22 18 22H6C4.89543 22 4 21.1046 4 20V4Z" fill="url(#origamiGradP1)" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1.6"/>
+                <path d="M14 2V8H20" stroke="#06b6d4" stroke-width="1.6"/>
+                <path d="M8 12L12 8L16 12L12 16L8 12Z" fill="url(#origamiGradP2)"/>
+              </svg>
+            </div>
+            <div class="brand-name" style="color: #ffffff;">Docu<span class="brand-gradient">Morph</span></div>
+          </div>
+          <p>The private, browser-based document transformation studio.</p>
+          <div style="margin-top: 14px; font-size: 0.82rem; color: #38bdf8;">
+            Director: <strong>Kusanam Siva Kumar</strong>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Conversion Tools</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">JPG to PDF</a></li>
+            <li><a href="index.html">PDF to Word</a></li>
+            <li><a href="index.html">Word to PDF</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Company</h4>
+          <ul class="footer-links-list">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="pricing.html">Pricing ($8 / $79)</a></li>
+            <li><a href="contact.html">Contact Support</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Legal & Security</h4>
+          <ul class="footer-links-list">
+            <li><a href="contact.html">Privacy Policy</a></li>
+            <li><a href="contact.html">Terms of Service</a></li>
+            <li><a href="contact.html">Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <div class="container footer-bottom-content">
+        <div>&copy; 2026 DocuMorph. All rights reserved. Registered by <strong>Kusanam Siva Kumar</strong>.</div>
+        <div>Engineered for private, effortless document transformation.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Payment Modal -->
+  <div class="modal-overlay" id="paymentModal" role="dialog" aria-modal="true">
+    <div class="payment-modal-box">
+      <button type="button" class="modal-close-btn">&times;</button>
+      <div class="payment-header">
+        <span class="payment-plan-pill" id="paymentPlanPill">Monthly Pro Plan</span>
+        <h3 class="payment-title">Upgrade to DocuMorph Pro</h3>
+        <div class="payment-amount" id="paymentAmountDisplay">$8</div>
+        <p style="font-size: 0.85rem; color: var(--text-muted);">Unlimited conversions &bull; All 3 formats &bull; No limits</p>
+      </div>
+
+      <div class="payment-tabs-switch">
+        <button type="button" class="payment-tab-btn active" id="payTabUpi">
+          <span>📱</span>
+          <span>Pay via UPI / QR</span>
+        </button>
+        <button type="button" class="payment-tab-btn" id="payTabCard">
+          <span>💳</span>
+          <span>Credit / Debit Card</span>
+        </button>
+      </div>
+
+      <div class="upi-panel active" id="upiPanel">
+        <p style="font-size: 0.86rem; color: var(--text-muted); margin-bottom: 12px;">Scan the QR code with any UPI app</p>
+        <div class="scanner-frame">
+          <div class="scanner-laser"></div>
+          <svg width="100%" height="100%" viewBox="0 0 100 100" fill="#0f172a">
+            <rect x="5" y="5" width="26" height="26" fill="none" stroke="#2563eb" stroke-width="4" rx="3"/>
+            <rect x="11" y="11" width="14" height="14" fill="#06b6d4"/>
+            <rect x="69" y="5" width="26" height="26" fill="none" stroke="#2563eb" stroke-width="4" rx="3"/>
+            <rect x="75" y="11" width="14" height="14" fill="#06b6d4"/>
+            <rect x="5" y="69" width="26" height="26" fill="none" stroke="#2563eb" stroke-width="4" rx="3"/>
+            <rect x="11" y="75" width="14" height="14" fill="#06b6d4"/>
+            <rect x="38" y="10" width="6" height="6" fill="#2563eb"/><rect x="48" y="10" width="12" height="6" fill="#06b6d4"/>
+            <rect x="38" y="22" width="14" height="6" fill="#2563eb"/><rect x="56" y="22" width="6" height="6" fill="#06b6d4"/>
+            <rect x="10" y="38" width="8" height="6" fill="#06b6d4"/><rect x="22" y="38" width="6" height="8" fill="#2563eb"/>
+            <rect x="34" y="38" width="16" height="6" fill="#06b6d4"/><rect x="54" y="38" width="8" height="10" fill="#2563eb"/>
+            <rect x="68" y="38" width="22" height="6" fill="#06b6d4"/><rect x="10" y="50" width="18" height="8" fill="#2563eb"/>
+            <circle cx="50" cy="50" r="8" fill="#06b6d4"/>
+            <circle cx="50" cy="50" r="4" fill="#ffffff"/>
+          </svg>
+        </div>
+        <div class="upi-id-box">
+          <span style="color: var(--text-muted); font-size: 0.8rem;">UPI ID:</span>
+          <span style="font-family: monospace; color: var(--primary);">kusanam.sivakumar@upi</span>
+        </div>
+        <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 18px;">
+          Payee: <strong>Kusanam Siva Kumar</strong> &bull; Amount: <span id="upiAmountText" style="font-weight: 800; color: var(--text-main);">$8.00 (₹680)</span>
+        </div>
+        <button type="button" class="btn-primary" id="verifyUpiBtn" style="width: 100%; justify-content: center; font-size: 0.95rem; padding: 12px;">
+          <span id="upiPayBtnText">&check; Verify & Complete Payment</span>
+        </button>
+      </div>
+
+      <div class="card-panel" id="cardPanel">
+        <form id="creditCardForm">
+          <div class="form-group">
+            <label class="form-label">Cardholder Name</label>
+            <input type="text" class="form-input" id="cardName" placeholder="Kusanam Siva Kumar" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Card Number</label>
+            <div class="card-number-wrapper">
+              <input type="text" class="form-input" id="cardNumber" placeholder="4532 •••• •••• 8921" maxlength="19" required>
+              <span class="card-brand-icon">💳</span>
+            </div>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+            <div class="form-group">
+              <label class="form-label">Expiry (MM/YY)</label>
+              <input type="text" class="form-input" id="cardExpiry" placeholder="08/29" maxlength="5" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">CVV / CVC</label>
+              <input type="password" class="form-input" id="cardCvv" placeholder="123" maxlength="4" required>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary" id="cardPayBtn" style="width: 100%; justify-content: center; font-size: 0.95rem; padding: 12px;">
+            <span id="cardPayBtnText">Pay $8.00 Securely</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Modal -->
+  <div class="modal-overlay" id="successModal" role="dialog" aria-modal="true">
+    <div class="payment-modal-box" style="text-align: center;">
+      <button type="button" class="modal-close-btn">&times;</button>
+      <div style="font-size: 3.5rem; margin-bottom: 12px;">🎊</div>
+      <h3 style="font-size: 1.6rem; font-weight: 800; color: var(--text-main); margin-bottom: 8px;">DocuMorph Pro Unlocked!</h3>
+      <p style="font-size: 0.95rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 24px;">
+        Thank you! Your payment has been confirmed. You now have <strong>Unlimited Conversions</strong> across all formats.
+      </p>
+      <a href="index.html" class="btn-primary" style="padding: 12px 36px; justify-content: center;">Start Converting &rarr;</a>
+    </div>
+  </div>
+
+  <div class="toast-notice" id="toastNotice"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
